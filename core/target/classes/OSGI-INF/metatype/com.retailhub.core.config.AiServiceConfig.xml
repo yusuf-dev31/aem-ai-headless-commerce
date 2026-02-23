@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metatype:MetaData xmlns:metatype="http://www.osgi.org/xmlns/metatype/v1.2.0" localization="OSGI-INF/l10n/com.retailhub.core.config.AiServiceConfig">
+  <OCD id="com.retailhub.core.config.AiServiceConfig" name="RetailHub AI Service Configuration" description="Configuration for AI API integration">
+    <AD id="apiEndpoint" type="String" name="API Endpoint" default="https://api.example.com/generate"/>
+    <AD id="apiKey" type="String" name="API Key" default=""/>
+    <AD id="connectTimeoutMs" type="Integer" name="Connect Timeout (ms)" default="15000"/>
+    <AD id="requestTimeoutMs" type="Integer" name="Request Timeout (ms)" default="15000"/>
+    <AD id="socketTimeoutMs" type="Integer" name="Socket Timeout (ms)" default="15000"/>
+  </OCD>
+  <Designate pid="com.retailhub.core.services.impl.AiServiceImpl">
+    <Object ocdref="com.retailhub.core.config.AiServiceConfig"/>
+  </Designate>
+</metatype:MetaData>

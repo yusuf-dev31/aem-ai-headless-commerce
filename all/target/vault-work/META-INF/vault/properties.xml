@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+<comment>Retail Hub AEM - All</comment>
+<entry key="allowIndexDefinitions">false</entry>
+<entry key="created">2026-02-23T09:03:58.160Z</entry>
+<entry key="groupId">com.retailhub</entry>
+<entry key="name">retailhub-aem.all</entry>
+<entry key="description">All content package for Retail Hub AEM</entry>
+<entry key="artifactId">retailhub-aem.all</entry>
+<entry key="version">1.0.0-SNAPSHOT</entry>
+<entry key="packageType">container</entry>
+<entry key="requiresRoot">false</entry>
+<entry key="group">com.retailhub</entry>
+</properties>

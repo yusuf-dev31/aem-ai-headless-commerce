@@ -1,0 +1,23 @@
+<sly data-sly-use.model="com.retailhub.core.models.ProductCardModel"/>
+
+<div class="product-card" data-sly-test="${model.productFragmentPath}">
+    <div class="product-card__actions">
+        <i class="ri-bookmark-line"></i>
+        <i class="ri-heart-line"></i>
+        <i class="ri-shopping-cart-2-line"></i>
+    </div>
+
+    <div class="product-card__media" data-sly-test="${model.productImage}">
+        <img class="product-card__image" src="${model.productImage @ context='uri'}" alt="${model.title @ context='attribute'}" />
+    </div>
+
+    <div class="product-card__body">
+        <h2 class="product-card__title">${model.title}</h2>
+        <p class="product-card__description">${model.aiDescription}</p>
+        <p class="product-card__price"><span class="product-card__price-label">Price:</span> ₹ ${model.price}</p>
+    </div>
+</div>
+
+<sly data-sly-test="${!model.productFragmentPath}">
+    <p>Select a product fragment to enable AI description.</p>
+</sly>

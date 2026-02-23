@@ -1,0 +1,16 @@
+com\retailhub\core\schedulers\package-info.class
+com\retailhub\core\servlets\GenerateAiDescriptionServlet.class
+com\retailhub\core\schedulers\SimpleScheduledTask.class
+com\retailhub\core\listeners\SimpleResourceListener.class
+com\retailhub\core\models\HelloWorldModel.class
+com\retailhub\core\services\AiService.class
+com\retailhub\core\models\ProductCardModel.class
+com\retailhub\core\listeners\package-info.class
+com\retailhub\core\services\impl\AiServiceImpl.class
+com\retailhub\core\models\package-info.class
+com\retailhub\core\config\AiServiceConfig.class
+com\retailhub\core\filters\LoggingFilter.class
+com\retailhub\core\servlets\package-info.class
+com\retailhub\core\servlets\SimpleServlet.class
+com\retailhub\core\filters\package-info.class
+com\retailhub\core\schedulers\SimpleScheduledTask$Config.class

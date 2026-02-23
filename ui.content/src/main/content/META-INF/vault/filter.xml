@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/retailhub" mode="merge"/>
+    <filter root="/content/retailhub" mode="merge"/>
+    <filter root="/content/dam/retailhub/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/retailhub" mode="merge"/>
+</workspaceFilter>

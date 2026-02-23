@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+Created-By: Apache Jackrabbit FileVault - Package Maven Plugin 1.1.6
+Build-Jdk-Spec: 11
+Implementation-Title: Retail Hub AEM - UI content
+Implementation-Version: 1.0.0-SNAPSHOT
+Content-Package-Type: content
+Content-Package-Id: com.retailhub:retailhub-aem.ui.content:1.0.0-SNAPSHO
+ T
+Content-Package-Description: UI content package for Retail Hub AEM
+Content-Package-Dependencies: com.retailhub:retailhub-aem.ui.apps:1.0.0-
+ SNAPSHOT
+Content-Package-Dependencies-Locations: com.retailhub:retailhub-aem.ui.a
+ pps:1.0.0-SNAPSHOT=maven:com.retailhub:retailhub-aem.ui.apps:1.0.0-SNAP
+ SHOT:zip
+Content-Package-Roots: /conf/retailhub,/content/dam/retailhub/asset.jpg,
+ /content/experience-fragments/retailhub,/content/retailhub
+

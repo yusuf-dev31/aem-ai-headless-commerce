@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root
+        xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+        xmlns:jcr="http://www.jcp.org/jcr/1.0"
+        xmlns:cq="http://www.day.com/jcr/cq/1.0"
+        xmlns:granite="http://www.adobe.com/jcr/granite/1.0"
+        jcr:primaryType="nt:unstructured"
+        jcr:title="Product Card"
+        sling:resourceType="cq/gui/components/authoring/dialog"
+        extraClientlibs="[retailhub.productcard.dialog,retailhub.site]">
+
+    <content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="granite/ui/components/coral/foundation/container">
+
+        <items jcr:primaryType="nt:unstructured">
+
+            <tabs
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/coral/foundation/tabs">
+
+                <items jcr:primaryType="nt:unstructured">
+
+                    <properties
+                            jcr:primaryType="nt:unstructured"
+                            jcr:title="Properties"
+                            sling:resourceType="granite/ui/components/coral/foundation/container">
+
+                        <items jcr:primaryType="nt:unstructured">
+
+                            <columns
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+
+                                <items jcr:primaryType="nt:unstructured">
+
+                                    <column
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/container">
+
+                                        <items jcr:primaryType="nt:unstructured">
+
+                                            <productFragmentPath
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                                    fieldLabel="Select Product Content Fragment"
+                                                    name="./productFragmentPath"
+                                                    rootPath="/content/dam/retailhub"
+                                                    required="{Boolean}true"/>
+
+                                            <aiPrompt
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                    fieldLabel="AI Prompt (optional)"
+                                                    name="./aiPrompt"
+                                                    rows="3"
+                                                    emptyText="e.g. Emphasize comfort and durability"/>
+
+                                            <generateAiDescription
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/button"
+                                                    text="Generate AI Description"
+                                                    variant="primary"
+                                                    granite:class="productcard-dialog__generate"/>
+
+                                            <aiDescriptionPreview
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                                    fieldLabel="AI Description (Preview)"
+                                                    name="./aiDescriptionPreview"
+                                                    readOnly="{Boolean}true"
+                                                    rows="5"/>
+
+                                            <aiDescriptionHelp
+                                                    jcr:primaryType="nt:unstructured"
+                                                    sling:resourceType="granite/ui/components/coral/foundation/form/helptext"
+                                                    text="Generates and saves the AI description to the Content Fragment."/>
+
+                                        </items>
+                                    </column>
+
+                                </items>
+                            </columns>
+
+                        </items>
+                    </properties>
+
+                </items>
+            </tabs>
+
+        </items>
+    </content>
+</jcr:root>

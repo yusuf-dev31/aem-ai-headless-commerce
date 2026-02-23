@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+<comment>Retail Hub AEM - UI content</comment>
+<entry key="allowIndexDefinitions">false</entry>
+<entry key="acHandling">merge</entry>
+<entry key="dependencies-locations">com.retailhub:retailhub-aem.ui.apps:1.0.0-SNAPSHOT=maven:com.retailhub:retailhub-aem.ui.apps:1.0.0-SNAPSHOT:zip</entry>
+<entry key="created">2026-02-23T09:03:50.984Z</entry>
+<entry key="groupId">com.retailhub</entry>
+<entry key="description">UI content package for Retail Hub AEM</entry>
+<entry key="version">1.0.0-SNAPSHOT</entry>
+<entry key="packageType">content</entry>
+<entry key="requiresRoot">false</entry>
+<entry key="dependencies">com.retailhub:retailhub-aem.ui.apps:1.0.0-SNAPSHOT</entry>
+<entry key="cloudManagerTarget">none</entry>
+<entry key="name">retailhub-aem.ui.content</entry>
+<entry key="artifactId">retailhub-aem.ui.content</entry>
+<entry key="group">com.retailhub</entry>
+</properties>

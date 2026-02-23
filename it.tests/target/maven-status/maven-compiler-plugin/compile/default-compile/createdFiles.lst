@@ -1,0 +1,4 @@
+com\retailhub\it\tests\CreatePageIT.class
+com\retailhub\it\tests\PublishPageValidationIT.class
+com\retailhub\it\tests\GetPageIT.class
+com\retailhub\it\tests\HtmlUnitClient.class

@@ -1,0 +1,7 @@
+{
+  "apiEndpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+  "apiKey": "REPLACE-ME-WITH-YOUR-API-KEY",
+  "connectTimeoutMs": 15000,
+  "requestTimeoutMs": 15000,
+  "socketTimeoutMs": 20000
+}

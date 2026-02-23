@@ -1,0 +1,10 @@
+.retailhub-productlist {
+    padding: 40px 0;
+}
+
+/* Apply grid to the core container wrapper that holds product cards. */
+.retailhub-productlist .cmp-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+}

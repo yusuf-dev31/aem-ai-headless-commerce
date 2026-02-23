@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.retailhub.core.servlets.GenerateAiDescriptionServlet">
+  <property name="service.description" type="String" value="Generate AI description for a Content Fragment"/>
+  <property name="sling.servlet.paths" type="String" value="/bin/retailhub/generate-ai"/>
+  <property name="sling.servlet.methods" type="String" value="POST"/>
+  <service>
+    <provide interface="javax.servlet.Servlet"/>
+  </service>
+  <reference name="aiService" interface="com.retailhub.core.services.AiService" field="aiService"/>
+  <implementation class="com.retailhub.core.servlets.GenerateAiDescriptionServlet"/>
+</scr:component>

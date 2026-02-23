@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.retailhub.core.services.impl.AiServiceImpl" activate="activate" deactivate="deactivate" modified="activate">
+  <property name="apiEndpoint" type="String" value="https://api.example.com/generate"/>
+  <property name="apiKey" type="String" value=""/>
+  <property name="connectTimeoutMs" type="Integer" value="15000"/>
+  <property name="requestTimeoutMs" type="Integer" value="15000"/>
+  <property name="socketTimeoutMs" type="Integer" value="15000"/>
+  <service>
+    <provide interface="com.retailhub.core.services.AiService"/>
+  </service>
+  <implementation class="com.retailhub.core.services.impl.AiServiceImpl"/>
+</scr:component>

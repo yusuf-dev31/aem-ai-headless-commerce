@@ -1,0 +1,77 @@
+<sly data-sly-use.templates="core/wcm/components/commons/v1/templates.html"/>
+<sly data-sly-test.hasContent="${properties.brandName || properties.navItem1 || properties.navItem2 || properties.navItem3 || properties.navItem4 || properties.navItem5 || properties.heading || properties.bodyText || properties.backgroundImage}"/>
+
+<section class="navhero"
+         data-sly-test="${hasContent}"
+         style="background-image:url('${properties.backgroundImage @ context='uri'}');">
+
+    <div class="navhero__overlay"></div>
+
+    <div class="navhero__inner">
+
+        <!-- NAVBAR -->
+        <header class="navhero__nav">
+
+            <!-- LEFT: BRAND -->
+            <div class="navhero__brand">
+                <span class="navhero__brand-text">
+                    ${properties.brandName}
+                </span>
+            </div>
+
+            <!-- RIGHT: LINKS + CART -->
+            <div class="navhero__nav-right">
+
+                <nav class="navhero__links" aria-label="Primary">
+                    <a class="navhero__link"
+                       data-sly-test="${properties.navItem1}"
+                       href="${properties.navLink1 @ context='uri'}">
+                        ${properties.navItem1}
+                    </a>
+
+                    <a class="navhero__link"
+                       data-sly-test="${properties.navItem2}"
+                       href="${properties.navLink2 @ context='uri'}">
+                        ${properties.navItem2}
+                    </a>
+
+                    <a class="navhero__link"
+                       data-sly-test="${properties.navItem3}"
+                       href="${properties.navLink3 @ context='uri'}">
+                        ${properties.navItem3}
+                    </a>
+
+                    <a class="navhero__link"
+                       data-sly-test="${properties.navItem4}"
+                       href="${properties.navLink4 @ context='uri'}">
+                        ${properties.navItem4}
+                    </a>
+
+                    <a class="navhero__link"
+                       data-sly-test="${properties.navItem5}"
+                       href="${properties.navLink5 @ context='uri'}">
+                        ${properties.navItem5}
+                    </a>
+                </nav>
+
+                <div class="navhero__cart"
+                     data-sly-test="${properties.cartLabel}">
+                    <a class="navhero__cart-link"
+                       href="${properties.cartLink @ context='uri'}">
+                        ${properties.cartLabel}
+                    </a>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- HERO CONTENT -->
+        <div class="navhero__content">
+            <h1 class="navhero__title">${properties.heading}</h1>
+            <p class="navhero__text">${properties.bodyText}</p>
+        </div>
+
+    </div>
+</section>
+
+<sly data-sly-call="${templates.placeholder @ isEmpty=!hasContent, classAppend='navhero'}"/>

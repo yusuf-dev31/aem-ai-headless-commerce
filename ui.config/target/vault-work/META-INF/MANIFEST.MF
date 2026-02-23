@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Created-By: Apache Jackrabbit FileVault - Package Maven Plugin 1.1.6
+Build-Jdk-Spec: 11
+Implementation-Title: Retail Hub AEM - UI config
+Implementation-Version: 1.0.0-SNAPSHOT
+Content-Package-Type: container
+Content-Package-Id: com.retailhub:retailhub-aem.ui.config:1.0.0-SNAPSHOT
+Content-Package-Description: UI config package for Retail Hub AEM
+Content-Package-Roots: /apps/retailhub/osgiconfig
+
