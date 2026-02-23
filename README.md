@@ -11,6 +11,45 @@
 
 ---
 
+##  Tired of Manual Product Descriptions?
+
+**Your team shouldn't spend hours writing copy. Your catalog shouldn't wait.**
+
+Here's the reality: As your e-commerce catalog grows, your content team gets stretched thinner. Every new product means another description to write. Every update means rework. 
+
+The friction slows everything down.
+
+Your competitors aren't manually writing descriptions. **They're automating.**
+
+### The Solution: AI That Understands Your Products
+
+Retail Hub AEM integrates **Google Gemini AI** directly into Adobe Experience Manager.
+
+**Authors no longer write descriptions—they approve them.**
+
+- 🎯 Select a product
+- ⚡ Click "Generate with AI"
+- 🧠 Gemini analyzes your product + market trends + competitive positioning
+- ✨ Get a compelling, conversion-ready description in seconds
+
+**No external tools. No manual workflows. No hustle.**
+
+Just native AEM automation that transforms hours into seconds.
+
+**Your content team finally gets their time back.**
+
+## Quick Glimpse -Snapshots
+
+<img width="866" height="340" alt="Snapshot" src="https://github.com/user-attachments/assets/8aa53eed-a200-4b4d-9cc1-878c84d5e3eb" />
+
+<img width="959" height="408" alt="Headless CF" src="https://github.com/user-attachments/assets/6c063be1-755a-419b-be4f-a1f7c999a1ad" />
+<img width="557" height="352" alt="ai-based-cf-dialog" src="https://github.com/user-attachments/assets/4128b333-771e-4c03-ad49-f35d4836016f" />
+
+## 📸 Config -Snapshots
+<img width="857" height="171" alt="configMgrRetailHub" src="https://github.com/user-attachments/assets/6300767e-a72e-47a0-beff-e41fe639f0a4" />
+
+---
+
 ## Table of Contents
 
 - [Executive Overview](#executive-overview)
@@ -224,7 +263,7 @@ mvn -B clean install -PautoInstallPackage
 
 ### Verification
 
-1. Navigate to `http://localhost:4502`
+1. Navigate to `http://localhost:4504`
 2. Check **Tools → Deployment → Packages** for successful installation
 3. Verify Content Fragment Model at `/conf/retailhub/settings/dam/cfm/models`
 4. Test GraphQL at `/graphql/graphiql.html`
@@ -270,9 +309,12 @@ aem-ai-headless-commerce/
 ---
 
 ## Support & Resources
+## 🤝 Connect with Me
 
-For additional help or contributions, please refer to the project issues and documentation within the repository.
+**Yusuf Nihal** <br> *2x Adobe Certified AEM Developer <br> (Sites Expert & Assets Professional) <br> Azure AI & AWS CP Certified | Java | MERN STACK*
+
+* 📧 **Email:** [Nihaalkhan5@gmail.com](mailto:Nihaalkhan5@gmail.com)
+* 🔗 **Linkedin:** [Connect on LinkedIn](https://www.linkedin.com/in/yusufnihal31/)
 
 ---
-
-**Last Updated:** 2026-02-23
+*If you find this project useful, please consider giving it a ⭐ on GitHub!*
